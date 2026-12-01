@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08080c" />
+
+    <!-- Prevent white flash before CSS loads -->
+<style>
+  html,
+  body {
+    margin: 0;
+    min-height: 100%;
+    background: #08080c;
+    color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  #loader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: grid;
+    place-content: center;
+    gap: 20px;
+    background: #08080c;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    letter-spacing: 5px;
+  }
+
+  .loader-line {
+    width: 120px;
+    height: 2px;
+    background: #a78bfa;
+  }
+</style>
+
+<!-- Load CSS directly before the page renders -->
+<link rel="stylesheet" href="/src/style.css" />
+
+   <meta
+  name="description"
+  content="Aditya Raj Singh — B.Tech Computer Science Engineering student, software developer and programmer. Explore my projects, technical skills and development journey."
+/>
+
+<meta
+  name="keywords"
+  content="Aditya Raj Singh, Software Developer, C++, Java, Python, DSA, Web Development, AngularJS, Portfolio"
+/>
+
+<meta name="author" content="Aditya Raj Singh" />
+
+<title>Aditya Raj Singh | Software Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <span>ADITYA®</span>
+      <div class="loader-line"></div>
+    </div>
+
+    <canvas id="webgl"></canvas>
+
+    <div class="site-shell">
+     
+<header class="navbar">
+  <a class="logo" href="#home">A<span>.</span></a>
+
+  <nav class="nav-links" id="mobile-navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="navbar-actions">
+    <a class="nav-cta" href="#contact">
+      Let's Talk <span>↗</span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mobile-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-content">
+            <div class="availability">
+              <span class="status-dot"></span>
+              AVAILABLE FOR OPPORTUNITIES
+            </div>
+
+            <p class="eyebrow">HELLO, I'M</p>
+
+            <h1>
+              ADITYA
+              <span>RAJ SINGH<span class="accent">.</span></span>
+            </h1>
+
+            <div class="role-line">
+              <span class="role-mark">✳</span>
+              <p>Software Developer <span>+</span> Programmer</p>
+            </div>
+
+            <p class="hero-description">
+              I build software, develop web applications and solve
+  problems through programming and data structures.
+  Turning ideas into practical digital solutions.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="primary-btn">
+                Explore My Work <span>↗</span>
+              </a>
+              <a href="#about" class="secondary-btn">
+                More About Me <span>↓</span>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <span>FOLLOW MY JOURNEY</span>
+             <a href="https://github.com/aditya190415"
+   target="_blank"
+   rel="noopener noreferrer">GITHUB ↗</a>
+              <a
+  href="https://www.linkedin.com/in/aditya-raj-singh-005b392a6/"
+  target="_blank"
+  rel="noopener noreferrer"
+>LINKEDIN ↗</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="image-frame">
+              <img
+                src="/images/profile.png"
+                alt="Portrait of Aditya Raj Singh"
+              />
+            </div>
+
+            <div class="floating-tag tag-top">
+              <span>✳</span> CREATIVE MIND
+            </div>
+
+            <div class="floating-tag tag-bottom">
+              <span class="tag-number">01</span>
+              <div>
+                <strong>BUILDING</strong>
+                <small>THE FUTURE</small>
+              </div>
+            </div>
+
+            <div class="visual-glow"></div>
+          </div>
+
+          <div class="hero-bottom">
+            <span>PORTFOLIO © 2026</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+            <span>BASED IN INDIA</span>
+          </div>
+        </section>
+
+        <!-- MAGICAL DOORS EXPERIENCE -->
+<section class="doors-section" id="universe">
+
+  <div class="doors-heading">
+    <span class="section-label">01 / ENTER MY WORLD</span>
+
+    <h2>
+      Explore my
+      <span>universe.</span>
+    </h2>
+
+    <p>
+      Three doors. Three different experiences.
+      Choose where your journey begins.
+    </p>
+  </div>
+
+  <div class="doors-grid">
+
+    <!-- DOOR 01 -->
+    <button type="button" class="door-card" data-target="about">
+
+      <div class="door-scene">
+        <div class="door-aura"></div>
+
+        <div class="door-frame">
+          <div class="door-leaf">
+            <div class="door-inner">
+              <span class="door-icon">✳</span>
+              <span class="door-number">01</span>
+              <span class="door-name">ABOUT ME</span>
+              <span class="door-handle"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <span class="door-caption">DISCOVER MY STORY ↗</span>
+    </button>
+
+    <!-- DOOR 02 -->
+    <button type="button" class="door-card" data-target="projects">
+
+      <div class="door-scene">
+        <div class="door-aura"></div>
+
+        <div class="door-frame">
+          <div class="door-leaf">
+            <div class="door-inner">
+              <span class="door-icon">⌘</span>
+              <span class="door-number">02</span>
+              <span class="door-name">PROJECTS</span>
+              <span class="door-handle"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <span class="door-caption">EXPLORE MY WORK ↗</span>
+    </button>
+
+    <!-- DOOR 03 -->
+    <button type="button" class="door-card" data-target="contact">
+
+      <div class="door-scene">
+        <div class="door-aura"></div>
+
+        <div class="door-frame">
+          <div class="door-leaf">
+            <div class="door-inner">
+              <span class="door-icon">∞</span>
+              <span class="door-number">03</span>
+              <span class="door-name">CONTACT</span>
+              <span class="door-handle"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <span class="door-caption">LET'S CONNECT ↗</span>
+    </button>
+
+    <!-- DOOR 04 -->
+    <button type="button" class="door-card" data-target="skills">
+      <div class="door-scene">
+        <div class="door-aura"></div>
+        <div class="door-frame">
+          <div class="door-leaf">
+            <div class="door-inner">
+              <span class="door-icon">&lt;/&gt;</span>
+              <span class="door-number">04</span>
+              <span class="door-name">SKILLS</span>
+              <span class="door-handle"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="door-caption">EXPLORE MY EXPERTISE ↗</span>
+    </button>
+
+  </div>
+
+  <div class="universe-footer">
+    <span>CHOOSE YOUR DESTINATION</span>
+    <span>THE JOURNEY IS YOURS ✳</span>
+  </div>
+
+</section>
+<!-- END MAGICAL DOORS -->
+
+       <section class="intro-section" id="about">
+  <p class="section-label">01 / ABOUT ME</p>
+
+  <h2>
+    Building solutions with
+    <span>code and technology.</span>
+  </h2>
+
+  <p>
+    I'm Aditya Raj Singh, a Computer Science Engineering
+    student passionate about software development,
+    programming, web technologies and problem-solving.
+    I enjoy learning new technologies and turning ideas
+    into practical applications.
+  </p>
+</section>
+
+<!-- =================================
+     SKILLS SECTION
+================================= -->
+<section class="skills-section" id="skills">
+
+  <div class="skills-heading">
+    <p class="section-label">MY TECHNICAL EXPERTISE</p>
+    <h2>Skills & <span>Technologies</span></h2>
+    <p>
+      Technologies and concepts I use to build,
+      solve problems and develop as a software engineer.
+    </p>
+  </div>
+
+  <div class="skills-grid">
+
+    <!-- Programming -->
+    <article class="skill-card">
+      <div class="skill-card-top">
+        <span class="skill-index">01</span>
+        <span class="skill-symbol">&lt;/&gt;</span>
+      </div>
+      <h3>Programming Languages</h3>
+      <p class="skill-description">
+        Building programming fundamentals and writing efficient code.
+      </p>
+      <div class="skill-tags">
+        <span>C</span>
+        <span>C++</span>
+        <span>Java</span>
+        <span>Python</span>
+      </div>
+      <div class="skill-card-footer">CORE PROGRAMMING</div>
+    </article>
+
+    <!-- DSA -->
+    <article class="skill-card">
+      <div class="skill-card-top">
+        <span class="skill-index">02</span>
+        <span class="skill-symbol">{ }</span>
+      </div>
+      <h3>Data Structures & Algorithms</h3>
+      <p class="skill-description">
+        Strengthening problem-solving skills through logical thinking.
+      </p>
+      <div class="skill-tags">
+        <span>Arrays</span>
+        <span>Strings</span>
+        <span>Linked Lists</span>
+        <span>Stacks</span>
+        <span>Queues</span>
+        <span>Trees</span>
+        <span>Searching</span>
+        <span>Sorting</span>
+        <span>Recursion</span>
+      </div>
+      <div class="skill-card-footer">PROBLEM SOLVING</div>
+    </article>
+
+    <!-- Web Development -->
+    <article class="skill-card">
+      <div class="skill-card-top">
+        <span class="skill-index">03</span>
+        <span class="skill-symbol">⌘</span>
+      </div>
+      <h3>Web Development</h3>
+      <p class="skill-description">
+        Creating responsive and interactive web experiences.
+      </p>
+      <div class="skill-tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>AngularJS</span>
+      </div>
+      <div class="skill-card-footer">FRONTEND DEVELOPMENT</div>
+    </article>
+
+    <!-- Tools & Cloud -->
+    <article class="skill-card">
+      <div class="skill-card-top">
+        <span class="skill-index">04</span>
+        <span class="skill-symbol">⌘</span>
+      </div>
+      <h3>Developer Tools & Cloud</h3>
+      <p class="skill-description">
+        Working with development tools, version control and cloud concepts.
+      </p>
+      <div class="skill-tags">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <span>AWS</span>
+      </div>
+      <div class="skill-card-footer">DEVELOPER ECOSYSTEM</div>
+    </article>
+
+  </div>
+</section>
+
+
+       
+<!-- =================================
+     PROJECTS SECTION
+================================= -->
+<section class="projects-section" id="projects">
+
+  <div class="projects-heading">
+    <p class="section-label">02 / SELECTED WORK</p>
+    <h2>Projects & <span>Creations.</span></h2>
+    <p>
+      A collection of my development work, experiments
+      and applications built with code.
+    </p>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 01 -->
+    <article class="project-card project-featured">
+
+      <div class="project-visual portfolio-visual">
+        <span class="project-number">01</span>
+        <div class="project-visual-content">
+          <span class="project-code-icon">&lt;/&gt;</span>
+          <h3>3D Developer<br />Portfolio</h3>
+          <p>CREATIVE DEVELOPMENT EXPERIENCE</p>
+        </div>
+        <span class="project-status">PERSONAL PROJECT</span>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">
+          <span>WEB DEVELOPMENT</span>
+          <span>2026</span>
+        </div>
+
+        <h3>Interactive 3D Portfolio</h3>
+
+        <p>
+          A personal developer portfolio featuring a cosmic
+          environment, interactive 3D portals and smooth
+          animations to showcase my skills and work.
+        </p>
+
+        <div class="project-tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Three.js</span>
+          <span>GSAP</span>
+          <span>Lenis</span>
+        </div>
+
+        <div class="project-links">
+          <span>Currently Building</span>
+          <span class="project-arrow">↗</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 02 -->
+    <article class="project-card">
+
+      <div class="project-visual booking-visual">
+        <span class="project-number">02</span>
+        <div class="project-visual-content">
+          <span class="project-code-icon">{ }</span>
+          <h3>Event Booking<br />Application</h3>
+          <p>EVENT MANAGEMENT SYSTEM</p>
+        </div>
+        <span class="project-status">ANGULARJS PROJECT</span>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">
+          <span>WEB APPLICATION</span>
+          <span>ANGULARJS</span>
+        </div>
+
+        <h3>Event Booking System</h3>
+
+        <p>
+          An event booking application concept with user
+          registration, ticket categories, venue selection,
+          booking history and an admin dashboard.
+        </p>
+
+        <div class="project-tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>AngularJS</span>
+        </div>
+
+        <div class="project-links">
+          <span>Project Showcase</span>
+          <span class="project-arrow">↗</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="projects-footer">
+    <span>MORE PROJECTS COMING SOON</span>
+    <span>BUILT WITH LOGIC & CODE ✳</span>
+  </div>
+
+</section>
+
+
+        
+<!-- =================================
+     CONTACT SECTION
+================================= -->
+<section class="contact-section" id="contact">
+
+  <div class="contact-content">
+    <p class="section-label">03 / LET'S CONNECT</p>
+
+    <h2>
+      Have an idea?
+      <span>Let's build it.</span>
+    </h2>
+
+    <p class="contact-description">
+      I'm always interested in connecting with developers,
+      exploring opportunities and building meaningful
+      projects through technology.
+    </p>
+
+    <a
+      class="contact-email"
+      href="mailto:aditya185383@gmail.com"
+    >
+      <span>aditya185383@gmail.com</span>
+      <span class="contact-arrow">↗</span>
+    </a>
+
+   
+<div class="contact-actions">
+
+  <a
+    href="mailto:aditya185383@gmail.com"
+    class="primary-btn"
+  >
+    Email Me ↗
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/aditya-raj-singh-005b392a6/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="secondary-btn"
+  >
+    LinkedIn ↗
+  </a>
+
+  <a
+    href="https://github.com/aditya190415"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="secondary-btn"
+  >
+    GitHub ↗
+  </a>
+
+  <a
+    href="/resume.pdf"
+    download="Aditya_Raj_Singh_CV.pdf"
+    class="secondary-btn"
+  >
+    Download CV ↓
+  </a>
+
+</div>
+
+  </div>
+
+  <div class="contact-bottom">
+    <span>OPEN TO LEARNING & OPPORTUNITIES</span>
+    <span>LET'S CREATE SOMETHING GREAT ✳</span>
+  </div>
+
+</section>
+
+      </main>
+
+     
+<footer class="site-footer">
+
+  <div class="footer-main">
+    <a href="#home" class="footer-logo">
+      ADITYA<span>.</span>
+    </a>
+
+    <p>
+      Building ideas into reality through
+      programming, technology and code.
+    </p>
+
+    <div class="footer-socials">
+      <a
+        href="https://github.com/aditya190415"
+        target="_blank"
+        rel="noopener noreferrer"
+      >GitHub ↗</a>
+
+      <a
+        href="https://www.linkedin.com/in/aditya-raj-singh-005b392a6/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >LinkedIn ↗</a>
+
+      <a href="mailto:aditya185383@gmail.com">
+        Email ↗
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>ADITYA RAJ SINGH®</span>
+    <span>SOFTWARE DEVELOPER • PROGRAMMER</span>
+    <span>© 2026 ALL RIGHTS RESERVED</span>
+  </div>
+
+</footer>
+
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
